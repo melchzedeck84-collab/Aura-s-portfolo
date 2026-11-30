@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Melchzd</title>
+    <link rel="favicon/png" href="favicon.png">
+</head>
+<body>
+    <style>
+:root {
+  color-scheme: dark;
+  --bg: #08090d;
+  --bg-2: #0e1017;
+  --bg-card: #121520;
+  --bg-card-hover: #161a29;
+  --panel: rgba(255, 255, 255, 0.035);
+  --panel-2: rgba(255, 255, 255, 0.065);
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --dim: #64748b;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --accent: #6366f1;
+  --accent-2: #38bdf8;
+  --accent-green: #10b981;
+  --accent-amber: #f59e0b;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --max: 1140px;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", "JetBrains Mono", ui-monospace, monospace;
+}
+/* Handcrafted Footer */
+.container { padding: 56px 24px 28px; background: var(--bg); border-top: 1px solid var(--line); }
+.contact-grid { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1.8fr 1fr 1fr; gap: 36px; margin-bottom: 40px; }
+.contact-brand p { color: var(--muted); font-size: 0.86rem; max-width: 36ch; margin-top: 12px; line-height: 1.6; }
+.contact-col h4 { font-size: 0.8rem; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: #e2e8f0; margin-bottom: 12px; }
+.contact-links { display: flex; flex-direction: column; gap: 8px; }
+.contact-links a { color: var(--muted); font-size: 0.85rem; transition: 0.2s; display: flex; text-decoration: none; }
+.contact-links a:hover { color: #fff; }
+.contact-links a{
+    justify-content: center;
+    font-size: clamp(1.65rem, 3.2vw, 2.2rem)
+}
+.btn {
+    border: 1px solid rgba(99, 102, 241, 0.25); border-radius: var(--radius);
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(56, 189, 248, 0.08));
+    padding: 44px 28px; text-align: center;
+}
+.foot-bottom {
+  max-width: var(--max); margin: 0 auto; padding-top: 22px; border-top: 1px solid var(--line);
+  display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--dim); flex-wrap: wrap; gap: 10px;
+}
+h1 {
+    align-items: center;
+    font-weight: 700; margin: 20px 0 16px; letter-spacing: -0.035em;
+    font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.1;
+}
+
+    </style>
+
+    <header>
+        <h1>Get In Touch With Aura Lord</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Contact details-->
+         <section class="contact-grid">
+            <div class="contact-links">
+              <a href="https://t.me/melckzd" target="_blank" rel="noopener" class="btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13" stroke="#04121f" stroke-width="1.6"/></svg>
+                <span>Chat on Telegram</span> 
+                <a href="mailto:zoommast456@gmail.com" target="blank" rel="noopener" class="btn">Email: zoommast456@gmail.com</a> <br> 
+                <a href="https://github.com/melchzedeck453-web" target="_blank" rel="noopener" class="btn">Github: Melchzd</a>
+                </div>
+         </section>
+    </div>
+
+    <script>
+const CMD_OUTPUTS = {
+  contact: [
+    "Telegram: https://t.me/melckzd (@melckzd)",
+    "Email:    zoommast456@gmail.com",
+    "Github:   https://github.com/melchzedeck453-web"
+  ]
+};
+    </script>
+    
+</body>
+</html>
